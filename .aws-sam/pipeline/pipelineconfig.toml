@@ -1,0 +1,12 @@
+version = 0.1
+
+[default.pipeline_bootstrap.parameters]
+pipeline_user = "arn:aws:iam::710566004402:user/aws-sam-cli-managed-dev-pipeline-resou-PipelineUser-7172iozNfoag"
+permissions_provider = "AWS IAM"
+
+[dev.pipeline_bootstrap.parameters]
+pipeline_execution_role = "arn:aws:iam::710566004402:role/aws-sam-cli-managed-dev-pipel-PipelineExecutionRole-28xNaA6BTqkN"
+cloudformation_execution_role = "arn:aws:iam::710566004402:role/aws-sam-cli-managed-dev-p-CloudFormationExecutionRo-aJJeoDJDA47B"
+artifacts_bucket = "aws-sam-cli-managed-dev-pipeline-r-artifactsbucket-dd8cmzdwywya"
+image_repository = ""
+region = "us-east-1"
